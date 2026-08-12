@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output (rebuilt by `npm run build`)
+dist-server/
+dist-web/
+
+# Runtime logs
+*.log
+start.log
+
+# Tests
+test-results/
+.playwright/
+playwright-report/
+
+# Environment / secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# OS / editor noise
+.DS_Store
